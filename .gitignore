@@ -1,0 +1,19 @@
+#python
+backend/.venv/
+**/_pycache_/
+*.py[cod]
+.pytest_cache/
+
+#node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+#environment variables and secrets
+.env
+.env.*
+!.env.example
+
+#system files
+.DS_Store
+Thumbs.db
