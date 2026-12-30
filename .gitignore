@@ -17,3 +17,8 @@ frontend/.vite/
 #system files
 .DS_Store
 Thumbs.db
+
+#Local SQLITE database
+*.db
+*.db-shm
+*.db-wal

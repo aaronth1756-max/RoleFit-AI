@@ -93,3 +93,144 @@ body{
   text-align:left;
   line-height:1.6;
 }
+.analysis-section {
+  margin-top: 25px;
+  text-align: left;
+}
+.analysis-section > h2 {
+  margin-bottom: 20px;
+}
+.analysis-card {
+  padding: 18px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.45);
+}
+.analysis-card h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+.analysis-card p {
+  line-height: 1.6;
+}
+.entry {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+.entry:last-child {
+  border-bottom: none;
+}
+.entry h4 {
+  margin-top: 0;
+}
+.entry li {
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.skill-tag {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: rgba(59, 130, 246, 0.18);
+  color: #bfdbfe;
+  font-size: 14px;
+}
+.extracted-text-section {
+  margin-top: 24px;
+  text-align: left;
+}
+.extracted-text-section summary {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px 0;
+}
+.info-message {
+  margin-top: 15px;
+}
+.job-match-section{
+  margin-top:30px;
+  text-align:left;
+}
+.job-match-section textarea{
+  width:100%;
+  padding:14px;
+  margin:12px 0 16px;
+  border:1px solid rgba(148,163,184,0.35);
+  border-radius:10px;
+  background:rgba(15,23,42,0.45);
+  color:white;
+  font-family:inherit;
+  font-size:14px;
+  resize:vertical;
+  box-sizing:border-box;
+}
+.job-match-section textarea:focus{
+  outline:none;
+  border-color:#3b82f6;
+}
+.job-match-results{
+  margin-top:25px;
+  text-align:left;
+}
+.match-score{
+  font-size:36px;
+  font-weight:bold;
+  margin:10px 0;
+}
+.job-match-results li{
+  margin-bottom:8px;
+  line-height:1.5;
+}
+.interview-section{
+  margin-top:30px;
+  text-align:left;
+}
+.interview-results{
+  margin-top:25px;
+}
+.question-button{
+  display:block;
+  width:100%;
+  padding:10px;
+  margin:5px 0;
+  text-align:left;
+  background:rgba(59,130,246,0.10);
+  color:inherit;
+  border:1px solid rgba(148,163,184,0.25);
+  border-radius:8px;
+  cursor:pointer;
+}
+.question-button:hover{
+  border-color:#3b82f6;
+}
+.interview-section textarea{
+  width:100%;
+  padding:14px;
+  margin:12px 0;
+  border:1px solid rgba(148,163,184,0.35);
+  border-radius:10px;
+  background:rgba(15,23,42,0.45);
+  color:white;
+  font-family:inherit;
+  font-size:14px;
+  resize:vertical;
+  box-sizing:border-box;
+}
+.interview-section textarea:focus{
+  outline:none;
+  border-color:#3b82f6;
+}
+.evaluation-results{
+  margin-top:25px;
+}
+.evaluation-score{
+  font-size:36px;
+  font-weight:bold;
+  margin:10px 0;
+}
