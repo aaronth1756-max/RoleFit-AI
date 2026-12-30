@@ -37,6 +37,20 @@ RoleFit AI is a full-stack AI-powered application that helps candidates analyse 
 - Store candidate answers and evaluation results.
 - Support SQLite for local development and PostgreSQL for production configuration.
 
+## Screenshots
+
+### Home
+![RoleFit AI Home](screenshots/home.png)
+
+### Resume Analysis
+![Resume Analysis](screenshots/resume-analysis.png)
+
+### Job Matching
+![Job Matching](screenshots/job-matching.png)
+
+### Interview Preparation
+![Interview Preparation](screenshots/interview-preparation.png)
+
 ## Technology Stack
 
 | Component | Technologies |
@@ -244,5 +258,5 @@ The tests cover:
 
 Developed as a full-stack AI project integrating React, FastAPI, Gemini and SQLAlchemy.
 
-**GitHub Repository:**  
+**GitHub Repository:**
 https://github.com/aaronth1756-max/RoleFit-AI
