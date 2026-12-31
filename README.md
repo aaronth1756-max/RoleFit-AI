@@ -254,6 +254,37 @@ The tests cover:
 - AI-generated scores and feedback are estimates and should be reviewed rather than treated as definitive assessments.
 - Keep API keys and database credentials in environment variables. Never commit actual `.env` files or secrets to GitHub.
 
+## 🚀 Live Demo
+
+**Try RoleFit AI:** [https://rolefit-ai-frontend.onrender.com](https://rolefit-ai-frontend.onrender.com)
+
+The application is deployed and supports the complete resume-to-interview workflow.
+
+**Backend API:** [https://rolefit-ai-78kb.onrender.com](https://rolefit-ai-78kb.onrender.com)
+
+**API Documentation:** [https://rolefit-ai-78kb.onrender.com/docs](https://rolefit-ai-78kb.onrender.com/docs)
+
+## ☁️ Deployment Architecture
+
+RoleFit AI is deployed using the following services:
+
+| Component | Platform | Purpose |
+|---|---|---|
+| Frontend | Render Static Site | Hosts the React application |
+| Backend | Render Web Service | Runs the FastAPI application |
+| Database | Neon PostgreSQL | Stores resumes, interview sessions and answer evaluations |
+| AI Services | Google Gemini API | Powers resume analysis, job matching and interview feedback |
+
+### Production Workflow
+
+1. Users access the React frontend through the deployed Render Static Site.
+2. The frontend communicates with the FastAPI backend through HTTP requests.
+3. The backend processes requests and communicates with Google Gemini for AI-powered functionality.
+4. SQLAlchemy manages database operations with Neon PostgreSQL.
+5. Results are returned to the frontend and displayed to the user.
+
+**Deployment Configuration:** Environment variables are used to configure API URLs, database connections, CORS origins and AI credentials. Sensitive credentials are not stored in the repository.
+
 ## Author
 
 Developed as a full-stack AI project integrating React, FastAPI, Gemini and SQLAlchemy.
